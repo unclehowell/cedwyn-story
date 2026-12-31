@@ -1,3 +1,13 @@
+## [0.8.4] - 2026-12-31
+
+### Changed
+- Rerelease: align release metadata at v0.8.4 across the repository `.version`, the Story app `static/bpvsbuckler/.version`, `static/bpvsbuckler/package.json` and `static/bpvsbuckler/src/data/meta.json` (updated 2026-12-31).
+- Record release notes in this changelog and in GitHub release v0.8.4.
+
+### Not changed
+- No historical scene text, dates, evidence links or timeline entries changed. The timeline export remains v0.0.0.68, last updated 2026-10-19, 169 entries.
+- No shared inference contract is linked. `/epistemology/` returns 404, so the MU-636 read-only adapter remains on hold.
+
 ## [0.8.2] - 2026-10-24
 
 ### Fixed
